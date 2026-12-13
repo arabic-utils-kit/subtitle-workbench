@@ -1,0 +1,11 @@
+1
+00:00:01,000 --> 00:00:04,000
+A long cue covering two of the other cues.
+
+3
+00:00:03,350 --> 00:00:03,450
+This flashes by too quickly for a reader to finish.
+
+2
+00:00:01,950 --> 00:00:02,250
+Too quick.
